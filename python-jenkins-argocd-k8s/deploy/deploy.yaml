@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: todo
-          image: shravansp9/todo-app:11
+          image: shravansp9/todo-app:13
           ports:
             - containerPort: 8000
